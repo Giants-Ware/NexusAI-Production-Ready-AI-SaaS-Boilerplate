@@ -1,0 +1,10 @@
+.env.local
+node_modules/
+.next/
+db/*.db
+db/*.db-journal
+upload/*
+!upload/.gitkeep
+*.log
+.env
+.DS_Store
